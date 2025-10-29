@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Путь к профессии — Презентация</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#0b0f1c;--bg2:#111729;--accent:#00e0d1;--muted:#a1aab9;--text:#f1f5f9;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Inter',sans-serif;color:var(--text);background:linear-gradient(160deg,var(--bg1),var(--bg2));overflow-x:hidden}
+    header{padding:40px;text-align:center;background:rgba(255,255,255,0.03);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+    header h1{font-size:2.5rem;color:var(--accent)}
+    .container{max-width:1200px;margin:0 auto;padding:20px}
+    section{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:80px 0;gap:40px}
+    .text{flex:1 1 500px;}
+    .text h2{font-size:2rem;margin-bottom:10px;color:var(--accent)}
+    .text p{margin-bottom:16px;line-height:1.6;color:var(--text)}
+    .image{flex:1 1 400px;text-align:center}
+    .image img{max-width:100%;border-radius:20px;box-shadow:0 0 30px rgba(0,224,209,0.2)}
+    footer{text-align:center;padding:40px;color:var(--muted);border-top:1px solid rgba(255,255,255,0.05)}
+    nav{margin-top:20px;text-align:center}
+    nav button{background:transparent;border:1px solid var(--accent);color:var(--accent);padding:10px 20px;margin:0 10px;border-radius:30px;cursor:pointer;transition:0.3s}
+    nav button:hover{background:var(--accent);color:#000}
+    .slide{display:none;animation:fade 1s ease}
+    .slide.active{display:flex}
+    @keyframes fade{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+    /* Интерактивная карта */
+    .roadmap{width:100%;max-width:500px;margin:0 auto;position:relative;display:flex;flex-direction:column;align-items:center;gap:40px}
+    .roadmap::before{content:"";position:absolute;left:50%;top:0;width:4px;height:100%;background:linear-gradient(var(--accent),transparent);transform:translateX(-50%);}
+    .step{position:relative;width:80%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:20px 30px;text-align:center;transition:0.3s;backdrop-filter:blur(6px);cursor:pointer}
+    .step:hover{background:rgba(0,224,209,0.1);transform:scale(1.03)}
+    .step::before{content:"";position:absolute;left:50%;top:-30px;width:16px;height:16px;background:var(--accent);border-radius:50%;transform:translateX(-50%)}
+    .step h3{color:var(--accent);margin-bottom:10px}
+    .step p{color:var(--text);font-size:0.95rem;opacity:0.9}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Путь к профессии: от новичка до профессионала</h1>
+    <p>Образовательный сайт — ваш личный навигатор в мире знаний</p>
+  </header>
+  <div class="container">
+    <section class="slide active" id="s1">
+      <div class="text">
+        <h2><i class="ri-rocket-line"></i> Вступление</h2>
+        <p>В современном мире информации так много, что легко потеряться. Курсы, видео, статьи — всё обещает быстрый результат, но мало кто показывает реальный путь. Мой проект помогает каждому человеку найти этот путь и пройти его шаг за шагом.</p>
+        <p>Сайт «Путь к профессии» создан для тех, кто хочет расти осознанно. Он превращает обучение из хаотичного набора ссылок в понятную карту развития — от базовых знаний до уверенных профессиональных навыков.</p>
+      </div>
+      <div class="image"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Учёба"></div>
+    </section>
+
+    <section class="slide" id="s2">
+      <div class="text">
+        <h2><i class="ri-error-warning-line"></i> Проблема</h2>
+        <p>Сегодня начинающим специалистам сложно разобраться, с чего начать обучение. Кто-то хочет стать разработчиком, кто-то дизайнером или маркетологом, но все сталкиваются с одной трудностью — информации слишком много, а структуры нет.</p>
+        <p>Множество курсов противоречат друг другу, не выстраивают последовательность. В итоге человек учится месяцами, но не чувствует прогресса. Мой сайт решает эту проблему, создавая логичную дорожную карту для каждого направления.</p>
+      </div>
+      <div class="image"><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=80" alt="Проблема"></div>
+    </section>
+
+    <section class="slide" id="s3">
+      <div class="text">
+        <h2><i class="ri-lightbulb-flash-line"></i> Решение</h2>
+        <p>Пользователь выбирает профессию — например, «Веб-разработчик» или «Графический дизайнер» — и получает чёткий план обучения. Для каждого этапа есть материалы: книги, курсы, видео и практические задания. Всё структурировано по уровням сложности.</p>
+        <p>Таким образом сайт становится личным навигатором в мире знаний: он показывает направление, помогает оценить прогресс и мотивирует двигаться вперёд.</p>
+      </div>
+      <div class="image"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="Решение"></div>
+    </section>
+
+    <section class="slide" id="s4">
+      <div class="text">
+        <h2><i class="ri-map-pin-line"></i> Структура сайта</h2>
+        <p>Главная страница — это выбор профессии. Далее открывается карта обучения, разделённая на три уровня: «Новичок», «Средний» и «Продвинутый». Каждый уровень содержит темы, цели и список ресурсов.</p>
+        <p>Ниже представлена интерактивная вертикальная карта обучения — нажми на уровень, чтобы увидеть краткое описание.</p>
+        <div class="roadmap">
+          <div class="step" onclick="alert('Уровень: Новичок\n\nНа этом этапе изучаются основы профессии, базовые инструменты и терминология. Цель — понять фундамент и уверенно освоить азы.')">
+            <h3>🟢 Новичок</h3>
+            <p>Основы, ключевые понятия, базовые навыки</p>
+          </div>
+          <div class="step" onclick="alert('Уровень: Средний\n\nЗдесь акцент на практике и самостоятельных мини-проектах. Студент учится применять знания в реальных задачах и укрепляет навыки.')">
+            <h3>🟡 Средний</h3>
+            <p>Практика, мини-проекты, развитие уверенности</p>
+          </div>
+          <div class="step" onclick="alert('Уровень: Продвинутый\n\nРабота с реальными кейсами, участие в проектах, создание портфолио и подготовка к профессиональной деятельности.')">
+            <h3>🔵 Продвинутый</h3>
+            <p>Реальные кейсы, портфолио, выход на профессиональный уровень</p>
+          </div>
+        </div>
+      </div>
+    
+    </section>
+
+    <section class="slide" id="s5">
+      <div class="text">
+        <h2><i class="ri-hand-heart-line"></i> Польза проекта</h2>
+        <p>Сайт экономит время и силы. Вместо бесконечных поисков пользователь получает готовую систему. Он понимает, какие темы важны, какие можно пропустить, и как связаны разные области знаний.</p>
+        <p>Кроме того, сайт формирует индивидуальную траекторию. Пользователь отмечает, что уже освоил, и получает рекомендации, куда двигаться дальше. Это превращает самообразование в захватывающее путешествие.</p>
+      </div>
+      <div class="image"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Польза"></div>
+    </section>
+
+    <section class="slide" id="s6">
+      <div class="text">
+        <h2><i class="ri-rocket-2-line"></i> Потенциал развития</h2>
+        <p>В будущем проект может стать целой образовательной экосистемой. Можно добавить личные кабинеты, достижения, чат с менторами, рекомендации по профессиям и интеграцию с онлайн-курсами от партнёров.</p>
+        <p>Цель — сделать обучение не только удобным, но и социальным процессом, где каждый может делиться опытом, вдохновлять и расти вместе с другими.</p>
+      </div>
+      <div class="image"><img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=800&q=80" alt="Будущее"></div>
+    </section>
+
+<section class="slide" id="s7">
+<div class="text">
+<h2><i class="ri-user-smile-line"></i> Заключение</h2>
+<p>«Путь к профессии» — это не просто сайт, это отражение моего личного опыта. Я сам прошёл путь от растерянности к осознанному обучению, и теперь хочу помочь другим не терять время впустую.</p>
+<p>Я верю, что образование должно быть вдохновляющим, понятным и доступным каждому. Этот проект создан, чтобы каждый человек смог увидеть свой путь — от первых шагов до уверенного профессионализма.</p>
+</div>
+<div class="image">
+<img src="https://images.pexels.com/photos/4145196/pexels-photo-4145196.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Заключение" />
+</div>
+</section>
+
+    <nav>
+      <button onclick="prevSlide()">◀ Назад</button>
+      <button onclick="nextSlide()">Вперёд ▶</button>
+    </nav>
+  </div>
+  <footer>
+    © 2025 Путь к профессии | Сделано с вдохновением
+  </footer>
+<script>
+let current = 1;
+const total = 7;
+function showSlide(n){
+  document.querySelectorAll('.slide').forEach(s=>s.classList.remove('active'));
+  const slide = document.getElementById('s'+n);
+  if(slide) slide.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function nextSlide(){
+  current++; if(current>total) current=total; showSlide(current);
+}
+function prevSlide(){
+  current--; if(current<1) current=1; showSlide(current);
+}
+window.addEventListener('keydown',e=>{
+  if(e.code==='ArrowRight') nextSlide();
+  if(e.code==='ArrowLeft') prevSlide();
+});
+</script>
+</body>
+</html>
